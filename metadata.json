@@ -1,0 +1,6 @@
+{
+  "name": "EMIT(AI) — Personal AI Chief of Staff",
+  "description": "Personal AI Chief of Staff dashboard for email triage, calendar & weekly planning, simulated bill wallet tracking, prompt-injection guardrails, and human-in-the-loop approval workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
